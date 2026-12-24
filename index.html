@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Message de Vœux — Son Excellence WENDA MUKANGWA Placide</title>
+    <!-- Aperçu WhatsApp / réseaux sociaux (remplacez l'URL de l'image par votre lien public) -->
+    <meta property="og:title" content="Message Officiel de Vœux — 2027">
+    <meta property="og:description" content="De la part de Son Excellence Monsieur le Ministre WENDA MUKANGWA Placide">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://VOTRE-LIEN-IMAGE/photo.jpg">
+    <style>
+      :root {
+        --bleu: #0077ff;
+        --jaune: #f7c600;
+        --rouge: #d91e2a;
+        --fond-sombre: #090b0f;
+        --carte-sombre: #16191f;
+        --fond-clair: #eef2f6;
+        --texte-clair: #111827;
+      }
+
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+
+      body {
+        font-family: Georgia, "Times New Roman", serif;
+        min-height: 100vh;
+      }
+
+      .hidden { display: none !important; }
+
+      /* ÉCRAN 1 : Carte sombre */
+      #landing-screen {
+        min-height: 100vh;
+        background: var(--fond-sombre);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 1.25rem;
+      }
+
+      .landing-card {
+        width: 100%;
+        max-width: 440px;
+        background: var(--carte-sombre);
+        border: 2px solid var(--jaune);
+        border-radius: 20px;
+        padding: 2rem 1.5rem;
+        text-align: center;
+        color: #f9fafb;
+        box-shadow: 0 18px 45px rgba(0, 0, 0, 0.55);
+      }
+
+      .flag-bar {
+        width: 120px;
+        height: 8px;
+        margin: 0 auto 1.25rem;
+        border-radius: 999px;
+        background: linear-gradient(90deg, var(--bleu) 0 33.3%, var(--jaune) 33.3% 66.6%, var(--rouge) 66.6% 100%);
+      }
+
+      #landing-screen h1 {
+        color: var(--jaune);
+        font-size: 1.4rem;
+        font-weight: 800;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+        margin-bottom: 0.9rem;
+        padding-bottom: 0.35rem;
+        border-bottom: 2px dashed var(--jaune);
+        display: inline-block;
+      }
+
+      #landing-screen p {
+        color: #e5e7eb;
+        font-size: 1rem;
+        line-height: 1.38;
+        margin-bottom: 1.5rem;
+      }
+
+      .open-link {
+        width: 100%;
+        border: 0;
+        border-radius: 999px;
+        padding: 0.95rem 1.25rem;
+        font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+        font-size: 1rem;
+        font-weight: 700;
+        color: #111827;
+        background: var(--jaune);
+        box-shadow: 0 0 24px rgba(247, 198, 0, 0.45);
+        cursor: pointer;
+      }
+
+      /* ÉCRAN 2 : Message officiel */
+      #message-screen {
+        min-height: 100vh;
+        background: var(--fond-clair);
+        padding: 1rem 0.75rem 2rem;
+      }
+
+      .sheet {
+        max-width: 520px;
+        margin: 0 auto;
+        background: #ffffff;
+        border-radius: 14px;
+        overflow: hidden;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+      }
+
+      .header-official {
+        background: var(--bleu);
+        color: #ffffff;
+        text-align: center;
+        font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+        font-weight: 800;
+        font-size: 0.95rem;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        padding: 0.95rem;
+        border-bottom: 4px solid var(--jaune);
+      }
+
+      .photo-container {
+        background: #f8fafc;
+        text-align: center;
+        border-bottom: 3px solid var(--jaune);
+      }
+
+      .photo-container img {
+        display: block;
+        width: 100%;
+        max-height: 360px;
+        object-fit: cover;
+      }
+
+      .content-box {
+        padding: 1.4rem 1.25rem;
+        color: var(--texte-clair);
+        text-align: center;
+      }
+
+      /* Titres en gras et soulignés par des tirets */
+      .content-box > h2 {
+        color: #1d6fe8;
+        font-size: 1.25rem;
+        font-weight: 800;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        margin-bottom: 1rem;
+        padding-bottom: 0.25rem;
+        border-bottom: 2px dashed #1d6fe8;
+        display: inline-block;
+      }
+
+      .message-text p {
+        font-size: 1.02rem;
+        line-height: 1.38;
+        margin-bottom: 0.7rem;
+      }
+
+      .message-text h2 {
+        color: #1d6fe8;
+        font-size: 1.05rem;
+        font-weight: 800;
+        text-transform: uppercase;
+        margin: 1rem 0 0.4rem;
+        padding-bottom: 0.2rem;
+        border-bottom: 2px dashed #1d6fe8;
+        display: inline-block;
+      }
+
+      .highlight { font-weight: 700; }
+
+      .signature {
+        margin-top: 1.25rem;
+        padding-top: 0.95rem;
+        border-top: 2px solid #e5e7eb;
+        line-height: 1.35;
+      }
+
+      .signature .title { font-size: 0.95rem; color: #4b5563; }
+      .signature .name { font-size: 1.15rem; font-weight: 800; margin: 0.15rem 0; }
+      .signature .subtitle { font-style: italic; color: #6b7280; }
+
+      .actions {
+        display: flex;
+        justify-content: center;
+        margin-top: 1.25rem;
+      }
+
+      .btn-back {
+        border: 0;
+        border-radius: 10px;
+        padding: 0.7rem 1.4rem;
+        font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+        font-weight: 700;
+        font-size: 0.95rem;
+        background: #e5e7eb;
+        color: #111827;
+        cursor: pointer;
+      }
+
+      .footer-flag {
+        height: 12px;
+        background: linear-gradient(90deg, var(--bleu) 0 33.3%, var(--jaune) 33.3% 66.6%, var(--rouge) 66.6% 100%);
+      }
+
+      /* Signature Mazos.hkhk en gras et italique, police et taille d'origine */
+      .mazos-tag {
+        font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+        font-size: 1rem;
+        font-weight: 700;
+        font-style: italic;
+        text-align: center;
+        margin-top: 0.85rem;
+        color: #6b7280;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- ÉCRAN 1 -->
+    <section id="landing-screen">
+      <div class="landing-card">
+        <div class="flag-bar"></div>
+        <h1>Message Officiel de Vœux</h1>
+        <p>De la part de <strong>Son Excellence Monsieur le Ministre WENDA MUKANGWA Placide</strong></p>
+        <button type="button" class="open-link" onclick="ouvrirMessage()">👉 Cliquez ici pour voir le message</button>
+      </div>
+      <div class="mazos-tag">Mazos.hkhk</div>
+    </section>
+
+    <!-- ÉCRAN 2 -->
+    <section id="message-screen" class="hidden">
+      <div class="sheet">
+        <div class="header-official">République Démocratique du Congo</div>
+        <div class="photo-container">
+          <!-- Remplacez par l'URL publique de la photo si vous l'hébergez en ligne -->
+          <img src="photo.jpg" alt="Son Excellence Monsieur le Ministre WENDA MUKANGWA Placide">
+        </div>
+        <div class="content-box">
+          <h2>Message de Vœux</h2>
+          <div class="message-text">
+            <p>
+              À la population congolaise en général, à la population de la province du <span class="highlight">Sud-Kivu</span> et à celle du territoire de <span class="highlight">Shabunda</span> en particulier,
+            </p>
+            <h2>Au peuple congolais</h2>
+            <p>En cette période de fête, je vous adresse mes vœux les plus sincères. Que l’année 2027 apporte à notre pays la paix, l’unité et la prospérité.</p>
+            <h2>À la population du Sud-Kivu</h2>
+            <p>Que la sécurité revienne dans chaque village, que les familles se retrouvent et que le travail de chacun porte ses fruits.</p>
+            <h2>À mes frères et sœurs de Shabunda</h2>
+            <p>Ma pensée va tout particulièrement vers vous. Que cette nouvelle année nous apporte la santé, la concorde et le développement de notre territoire : des routes, des écoles et des soins pour tous. Restons unis et solidaires.</p>
+            <p>Que Dieu bénisse la RDC, le Sud-Kivu et le territoire de Shabunda.</p>
+          </div>
+          <div class="signature">
+            <div class="title">Son Excellence Monsieur le Ministre</div>
+            <div class="name">WENDA MUKANGWA Placide</div>
+            <div class="subtitle">Votre humble serviteur</div>
+          </div>
+
+          <div class="actions">
+            <button type="button" class="btn-back" onclick="retourAccueil()">Retour</button>
+          </div>
+        </div>
+        <div class="footer-flag"></div>
+      </div>
+      <div class="mazos-tag">Mazos.hkhk</div>
+    </section>
+
+    <script>
+      function ouvrirMessage() {
+        document.getElementById("landing-screen").classList.add("hidden");
+        document.getElementById("message-screen").classList.remove("hidden");
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+
+      function retourAccueil() {
+        document.getElementById("message-screen").classList.add("hidden");
+        document.getElementById("landing-screen").classList.remove("hidden");
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+    </script>
+  </body>
+</html>
